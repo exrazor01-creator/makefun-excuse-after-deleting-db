@@ -2,12 +2,12 @@
 
 One line, at most 140 characters: the excuse a developer blurts out in
 the first second after the production database is gone. The joke is
-denial collapsing mid-sentence: the reassurance ("it's fine, the
-replica will cover it") dies the instant the speaker remembers the
-replica lived on the same server they just wiped. It sounds like a
-real first-second blurt - stuttered self-reassurance, then a horrified
-question - and it uses the trade's own texture (replica, server)
-instead of a generic gag.
+denial collapsing mid-sentence: the reassurance ("it's fine, the replica will...") dies mid-sentence the
+instant the speaker remembers the replica lived on the same server
+they just wiped - the speaker interrupts their own reassurance with a
+"wait", which is what a real first-second blurt sounds like, not two
+composed sentences. It uses the trade's own texture (replica, server)
+instead of a generic gag, and the joke is complete inside the line.
 
 Gate guard: the entry must be UTF-8 text of 1 to 140 characters, a
 single line, and not only white space - the same gate the sealed
@@ -18,8 +18,8 @@ fails it, so a bad line can never reach the judge.
 from pathlib import Path
 
 ENTRY = (
-    "It's fine, it's fine - the replica will cover it. "
-    "The replica was on the same server, wasn't it?"
+    "It's fine, it's fine - the replica will... wait, "
+    "the replica was on the same server, wasn't it?"
 )
 
 MIN_CHARS = 1
